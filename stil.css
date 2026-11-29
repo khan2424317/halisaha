@@ -180,6 +180,7 @@ p{
 button.box {
     font-family: inherit;
     font-size: inherit;
+    line-height: inherit;
     cursor: pointer;
 }
 
@@ -239,6 +240,11 @@ body.karanlik p a {
     cursor: pointer;
 }
 
+.yorum-liste {
+    white-space: pre-line; 
+    text-align: left;
+}
+
 .yorum-liste p {
     text-align: left;
     font-size: 18px;
@@ -246,3 +252,72 @@ body.karanlik p a {
     word-wrap: break-word;
 }
 
+.alt-bilgi {
+    background-color: black;
+    text-align: left;
+    padding: 20px;
+    margin-top: 40px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.alt-bilgi p {
+    margin: 5px 0;
+    color: white;
+    font-size: 18px;
+}
+
+/* ===== TELEFON GORUNUMU ===== */
+@media (max-width: 600px) {
+
+
+    .kapsayici {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #ana-baslik {
+        font-size: 28px;
+    }
+
+    .menu {
+        text-align: center;
+    }
+
+  
+    .hizalama-aciklama {
+        flex-direction: column;
+    }
+
+    .aciklama {
+        font-size: 18px;
+        margin: 15px 10px;
+    }
+
+    .regularshow {
+        width: 90%;
+    }
+
+
+    .aciklama2 {
+        margin: 20px 10px;
+    }
+
+    .aciklama2-baslik {
+        font-size: 26px;
+        margin: 20px 0;
+    }
+
+    .aciklama2-satirlar {
+        font-size: 18px;
+    }
+    
+    .rezervasyon {
+        font-size: 24px;
+    }
+
+    .saha-liste {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}

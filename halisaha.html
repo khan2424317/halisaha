@@ -7,26 +7,25 @@
     <link rel="stylesheet" href="stil.css">
     <script src="ortak.js" defer></script>
     <script src = "anasayfa.js" defer></script>
-    <script src ="saha.js" defer></script>
 </head>
 <body>
 
 <div class="kapsayici">
     <h1 id="ana-baslik">GÖLBAŞI HALISAHA
-    <img src="top.jpg" class="top" alt="top-logo">    
+    <img src="top.jpg" class="top" alt="top-logo">
     </h1>
     <div class="menu">
     <a class="box" href="hakkimizda.html">Hakkımızda</a>
     <a class="box" href="iletisim.html">İletişim</a>
     <a class="box" href="#halisahalar" >Halısahalar</a>
-    <button id="tema" class="box">Karanlık</button>   
-    </div> 
+    <button id="tema" class="box">Karanlık</button>
+    </div>
 </div>
 
 <div class="hizalama-aciklama">
 <p class="aciklama">Hoş geldiniz! Ankaranın en iddialı halısahalarından olan gölbaşı halısahası olarak 10 yılı aşkın süredir hizmet vermektedir.Bu süreçte sayısız maç,dostluk kurulmuş ve güzel anılara ev sahipligi yapan gölbaşı halısahası için maçtan sonra çay,limonata ikramlarımızda vardır!.
 Gölbaşı halısahası Ankara'nin <strong>GÖLBAŞI</strong> ilçesinde bulunan gece saat <strong>11.00'a</strong> kadar açık halısahadır.</p>
- 
+
 <img src="regularshow.png" class="regularshow" alt="foto">
 
 </div>
@@ -50,7 +49,7 @@ Gölbaşı halısahası Ankara'nin <strong>GÖLBAŞI</strong> ilçesinde bulunan
      </div>
 </div>
 
-<p class="rezervasyon">Rezervasyon icin asagidaki sahalardan birini seciniz.</p>
+<p class="rezervasyon">Rezervasyon için aşağıdaki sahalardan birini seçiniz.</p>
 
 
 <div class="saha-liste" id="halisahalar">
@@ -61,44 +60,40 @@ Gölbaşı halısahası Ankara'nin <strong>GÖLBAŞI</strong> ilçesinde bulunan
 <div class="alt-satir">
 <h4><strong>KONUM1</strong></h4>
 <a href="https://www.google.com/maps" target="_blank">
-<img src="konum.png" class="konum-resim" width="50"></a>
+<img src="konum.png" class="konum-resim"></a>
         </div>
     <button id="favori1" class="favori">♡ Favorilere ekle</button>
 
-        <div class="yorum-alani">
-            <div class="yorum-alani">
-                <button id="yorumA1" class="dugme-basit">Zemin Çok İyi olmuş!</button>
-                <button id="yorumB1" class="dugme-basit">Fiyat uygun</button>
-                <button id="yorumC1" class="dugme-basit">Işıklar güzel</button>
-                <div id="yorumListesi1" class="yorum-liste"></div>
-            </div>
-            </div>
+         <div class="yorum-alani">
+             <!-- kullanıcı yorumunu input alarak ekleme saha 1 için -->
+            <input type="text" id="yorumKutusu1" > 
+            <button id="yorumGonder1" class="dugme-basit">Gönder</button>
+            <div id="yorumListesi1" class="yorum-liste"></div>
+        </div>
     </div>
-<div class="saha-kart"> 
+<div class="saha-kart">
 <a href="saha2.html">
 <img src="saha.jpg" class="saha-resim" alt="Saha logosu"></a>
 <div class="alt-satir">
 <h4><strong>KONUM2</strong></h4>
 <a href="https://www.google.com/maps" target="_blank">
-<img src="konum.png" class="konum-resim" width="50"></a> 
+<img src="konum.png" class="konum-resim" width="50"></a>
         </div>
 
         <button id="favori2" class="favori">♡ Favorilere ekle</button>
 
-            <div class="yorum-alani">
-                <button id="yorumA2" class="dugme-basit">Zemin Çok İyi olmuş!</button>
-                <button id="yorumB2" class="dugme-basit">Fiyat uygun</button>
-                <button id="yorumC2" class="dugme-basit">Işıklar güzel</button>
-                <div id="yorumListesi2" class="yorum-liste"></div>
-            </div>
+        <div class="yorum-alani">
+             <!-- kullanıcı yorumunu input alarak ekleme saha 2 için -->
+            <input type="text" id="yorumKutusu2"> 
+            <button id="yorumGonder2" class="dugme-basit">Gönder</button>
+            <div id="yorumListesi2" class="yorum-liste"></div>
+        </div>
     </div>
 </div>
-<br>
-<p><a href="iletisim.html">Bizimle calisin!</a></p>
-<ul>
-<li>Bize ulasın:</li>
-<ol>Mail</ol>
-<ol>Tel no</ol>
-</ul>
+
+<div class="alt-bilgi">
+    <p>Adres: X Mahallesi Y Caddesi No: 1  Gölbaşı / Ankara</p>
+    <p>© 2026 Gölbaşı Halısaha · Tüm hakları saklıdır.</p>
+</div>
 </body>
 </html>

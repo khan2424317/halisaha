@@ -2,10 +2,6 @@
 let favori1Mi = false;
 
 const favori1 = document.querySelector("#favori1");
-const yorumA1 = document.querySelector("#yorumA1");
-const yorumB1 = document.querySelector("#yorumB1");
-const yorumC1 = document.querySelector("#yorumC1");
-const yorumListesi1 = document.querySelector("#yorumListesi1");
 
 favori1.addEventListener("click", function () {
   if (favori1Mi === false) {
@@ -18,23 +14,19 @@ favori1.addEventListener("click", function () {
   favori1.classList.toggle("secili");
 });
 
-yorumA1.addEventListener("click", function () {
-  yorumListesi1.textContent = yorumListesi1.textContent + "Zemin çok iyi. ";
-});
-yorumB1.addEventListener("click", function () {
-  yorumListesi1.textContent = yorumListesi1.textContent + "Fiyat uygun. ";
-});
-yorumC1.addEventListener("click", function () {
-  yorumListesi1.textContent = yorumListesi1.textContent + "Işıklar güzel. ";
+//SAHA 1 YORUM
+const yorumListesi1 = document.querySelector("#yorumListesi1");
+const yorumKutusu1 = document.querySelector("#yorumKutusu1");
+const yorumGonder1 = document.querySelector("#yorumGonder1");
+
+yorumGonder1.addEventListener("click", function () {
+  console.log(yorumKutusu1.value);
+  yorumListesi1.textContent = yorumListesi1.textContent + yorumKutusu1.value +'\n';
 });
 
 let favori2Mi = false;
 
 const favori2 = document.querySelector("#favori2");
-const yorumA2 = document.querySelector("#yorumA2");
-const yorumB2 = document.querySelector("#yorumB2");
-const yorumC2 = document.querySelector("#yorumC2");
-const yorumListesi2 = document.querySelector("#yorumListesi2");
 
 favori2.addEventListener("click", function () {
   if (favori2Mi === false) {
@@ -46,13 +38,13 @@ favori2.addEventListener("click", function () {
   }
   favori2.classList.toggle("secili");
 });
+// SAHA 2 YORUM
+const yorumListesi2 = document.querySelector("#yorumListesi2");
+const yorumKutusu2 = document.querySelector("#yorumKutusu2");
+const yorumGonder2 = document.querySelector("#yorumGonder2");
 
-yorumA2.addEventListener("click", function () {
-  yorumListesi2.textContent = yorumListesi2.textContent + "Zemin çok iyi. ";
+yorumGonder2.addEventListener("click", function () {
+  console.log(yorumKutusu2.value);
+  yorumListesi2.textContent = yorumListesi2.textContent + yorumKutusu2.value +'\n';
 });
-yorumB2.addEventListener("click", function () {
-  yorumListesi2.textContent = yorumListesi2.textContent + "Fiyat uygun. ";
-});
-yorumC2.addEventListener("click", function () {
-  yorumListesi2.textContent = yorumListesi2.textContent + "Işıklar güzel. ";
-});
+

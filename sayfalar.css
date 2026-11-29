@@ -125,3 +125,46 @@ body.karanlik .balon h2,
 body.karanlik #form h2 {
     color: lightgreen;
 }
+
+
+.alt-bilgi {
+    background-color: black;
+    text-align: left;
+    padding: 20px;
+    margin-top: 40px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.alt-bilgi p {
+    margin: 5px 0;
+    color: white;
+    font-size: 18px;
+}
+
+/* ===== TELEFON GORUNUMU ===== */
+@media (max-width: 600px) {
+
+    .hakkimizda {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .hakkimizdasayfa {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    
+    .balon h2 {
+        font-size: 26px;
+    }
+
+    .balon p {
+        font-size: 18px;
+    }
+
+}
