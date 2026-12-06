@@ -24,11 +24,9 @@ h1{
    
 }
 
-
 .hakkimizdasayfa{
     display:flex;
     gap: 15px;
-
 }
 
 .box{
@@ -46,8 +44,6 @@ h1{
    transition: 0.3s;
    background-color: aqua; 
    transform: scale(1.2);
-
-
 }
 
 * {
@@ -141,7 +137,13 @@ body.karanlik #form h2 {
     font-size: 18px;
 }
 
-/* ===== TELEFON GORUNUMU ===== */
+/* telefon menü düğmesi: bilgisayarda gizli */
+#menu-dugme {
+    display: none;
+}
+
+
+/*telefon görünümü*/
 @media (max-width: 600px) {
 
     .hakkimizda {
@@ -165,6 +167,18 @@ body.karanlik #form h2 {
 
     .balon p {
         font-size: 18px;
+    }
+
+        #menu-dugme {
+        display: inline-block;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    #menu.acik {
+        display: flex;
     }
 
 }

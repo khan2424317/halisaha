@@ -1,6 +1,12 @@
 let secilenGun = "";
 let saat = 16;
 
+// sayfadaki saha adını oku: "Saha 1" ya da "Saha 2"
+const sahaAdi = document.querySelector("#sahaAdi").textContent;
+
+const adSoyad = document.querySelector("#adSoyad");
+const telefon = document.querySelector("#telefon");
+
 const saatYazi = document.querySelector("#saatYazi");
 const saatArtir = document.querySelector("#saatArtir");
 const saatAzalt = document.querySelector("#saatAzalt");
@@ -52,9 +58,21 @@ saatAzalt.addEventListener("click", function () {
 });
 
 kaydet.addEventListener("click", function () {
-  if (secilenGun === "") {
+  
+  const anahtar = sahaAdi + " " + secilenGun + " " + saat;
+
+  if (adSoyad.value === "") {
+    mesaj.textContent = "Lütfen adınızı yazın.";
+  } else if (telefon.value === "") {
+    mesaj.textContent = "Lütfen telefon numaranızı yazın.";
+  } else if (secilenGun === "") {
     mesaj.textContent = "Lütfen bir gün seçin.";
+  } else if (localStorage.getItem(anahtar) !== null) {
+    // defterde bu saat için kayıt var: dolu
+    mesaj.textContent = secilenGun + " " + saat + ".00 dolu. Lütfen başka bir saat seçin.";
   } else {
-    mesaj.textContent = secilenGun + " " + saat + ".00 için rezervasyonunuz alındı.";
+    // kayıt yok: deftere yaz, rezervasyonu al
+    localStorage.setItem(anahtar, adSoyad.value + " - " + telefon.value);
+    mesaj.textContent = adSoyad.value + ", " + secilenGun + " " + saat + ".00 için rezervasyonunuz alındı.";
   }
 });

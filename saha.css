@@ -29,6 +29,7 @@ body {
 
 .kart table {
     width: 100%;
+    /* border collapse kısmı çerçeveleri alt alta dizer */
     border-collapse: collapse;
     border: none;
 }
@@ -47,15 +48,12 @@ body {
 }
 
 .kart input {
+    /* yuvarlakların yanındaki boşluk */
     margin-right: 8px;
 }
 
-.kart select {
-    font-size: 18px;
-    padding: 4px;
-}
-
 .kart button {
+    /* kaydet düğmesi */
     display: block;
     margin: 20px auto 0;
     padding: 10px 30px;
@@ -201,4 +199,67 @@ body.karanlik .kart tr:hover {
     margin: 5px 0;
     color: white;
     font-size: 18px;
+}
+
+#menu-dugme {
+    display: none;
+}
+
+/* ad soyad ve telefon kutuları */
+.bilgiler {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.bilgiler label {
+    display: block;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.bilgiler input {
+    width: 100%;
+    padding: 8px;
+    font-size: 18px;
+    border: 1px solid gray;
+    margin-right: 0;
+}
+
+.kart h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+
+/* telefon görünümü */
+@media (max-width: 600px) {
+
+    .kapsayici {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #ana-baslik {
+        font-size: 28px;
+    }
+
+    .menu {
+        text-align: center;
+    }
+
+    .kart h2 {
+        font-size: 22px;
+    }
+
+    #menu-dugme {
+        display: inline-block;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    #menu.acik {
+        display: block;
+    }
 }
