@@ -14,3 +14,6 @@ JavaScript ile siteye etkileşim ekledim: karanlık mod, favori düğmeleri, saa
 
 https://drive.google.com/file/d/1nNhCGJnawUI3mRvwQeN4jpHtSmyxBbP4/view?usp=sharing (hafta 5)
 Medya sorgusuyla siteyi telefona uyumlu hale getirdim. Kullanıcıların kendi yorumunu yazabileceği bölümü ekledim, karanlık modu bütün sayfalara yaydım ve sayfaların altına bilgi kutusu koydum.
+
+https://drive.google.com/file/d/1MBWDZlzZlAHWiCHKMe7w_GcAzVCdGg4h/view?usp=sharing (hafta 6)
+Telefonda açılan menü ekledim ve rezervasyon formuna ad, telefon ve boş alan kontrolü koydum. localStorage ile tema, favoriler, yorumlar ve rezervasyonlar sayfa yenilenince kaybolmuyor, aynı saatin ikinci kez alınması engelleniyor.
