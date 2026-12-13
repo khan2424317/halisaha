@@ -39,3 +39,13 @@ button {
 button:hover {
     background-color: black;
 }
+
+#formMesaj {
+    text-align: center;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+body.karanlik #formMesaj {
+    color: lightgreen;
+}

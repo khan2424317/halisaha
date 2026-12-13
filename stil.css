@@ -256,6 +256,50 @@ body.karanlik .regularshow {
     display:none;
 }
 
+/* ===== FİYAT LİSTESİ ===== */
+.fiyat-kutu {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.fiyat-kutu h2 {
+    margin-top: 0;
+    color: darkgreen;
+}
+
+.fiyat-tablo {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 20px;
+}
+
+.fiyat-tablo th
+.fiyat-tablo td {
+    padding: 10px;
+    border-bottom: 1px solid gray;
+}
+
+.fiyat-not {
+    font-size: 20px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+/* karanlık modda fiyat kutusu */
+body.karanlik .fiyat-kutu {
+    background-color: #333333;
+    border-color: white;
+}
+
+body.karanlik .fiyat-kutu h2 {
+    color: lightgreen;
+}
+
 /* telefon görünümü*/
 @media (max-width: 600px) {
 
@@ -322,5 +366,8 @@ body.karanlik .regularshow {
         display: block;
     }
 
+    .fiyat-kutu {
+        margin: 20px 10px;
+    }
 }
 
