@@ -17,3 +17,6 @@ Medya sorgusuyla siteyi telefona uyumlu hale getirdim. Kullanıcıların kendi y
 
 https://drive.google.com/file/d/1MBWDZlzZlAHWiCHKMe7w_GcAzVCdGg4h/view?usp=sharing (hafta 6)
 Telefonda açılan menü ekledim ve rezervasyon formuna ad, telefon ve boş alan kontrolü koydum. localStorage ile tema, favoriler, yorumlar ve rezervasyonlar sayfa yenilenince kaybolmuyor, aynı saatin ikinci kez alınması engelleniyor.
+
+https://drive.google.com/file/d/17oxZoQBVsuf58wk5MbRx-eeqxCSJRgK0/view?usp=sharing (hafta 7)
+İletişim formunu çalışır hale getirdim: boş alanları required ile tarayıcı kontrol ediyor, gönderilince teşekkür mesajı çıkıyor. Ana sayfaya fiyat listesi ekledim, saha sayfasında da seçilen saate göre ücret otomatik hesaplanıyor.
