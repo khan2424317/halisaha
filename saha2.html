@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GOLBASI HALISAHA</title>
+    <title>GÖLBAŞI HALISAHA</title>
     <link rel="stylesheet" href="saha.css">
     <script src="ortak.js" defer></script>
     <script src="saha.js" defer></script>
 </head>
 <body>
-    <div class="kapsayici">
+
+
+<div class="kapsayici">
     <h1 id="ana-baslik">GÖLBAŞI HALISAHA
-    <img src="top.jpg" class="top" alt="top-logo">
+        <img src="top.jpg" class="top" alt="top-logo">
     </h1>
 
     <button id="menu-dugme" class="box">☰ Menü</button>
@@ -23,81 +25,89 @@
         <button id="tema" class="box">Karanlık</button>
     </div>
 </div>
+
+
+<div class="saha-duzen">
+
     <div class="kart">
-    <h3 id="sahaAdi">Saha 2</h3>    
+        <h3 id="sahaAdi">Saha 2</h3>
+        <h2>Kiralamak istediğiniz günü ve saati seçin!</h2>
 
+        <div class="bilgiler">
+            <label for="adSoyad">Ad Soyad</label>
+            <input type="text" id="adSoyad">
 
-    <h2>Kiralamak istediğiniz günü ve saati seçin!</h2>
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon">
+        </div>
 
-    <div class="bilgiler">
-        <label for="adSoyad">Ad Soyad</label>
-        <input type="text" id="adSoyad">
+        <table>
+            <tr>
+                <th>Gün</th>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="pzt" name="gun">
+                    <label for="pzt">Pazartesi</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="sali" name="gun">
+                    <label for="sali">Salı</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="carsamba" name="gun">
+                    <label for="carsamba">Çarşamba</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="persembe" name="gun">
+                    <label for="persembe">Perşembe</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="cuma" name="gun">
+                    <label for="cuma">Cuma</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="cumartesi" name="gun">
+                    <label for="cumartesi">Cumartesi</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="radio" id="pazar" name="gun">
+                    <label for="pazar">Pazar</label>
+                </td>
+            </tr>
+        </table>
 
-        <label for="telefon">Telefon</label>
-        <input type="tel" id="telefon">
+        <p>
+            Saat:
+            <button id="saatAzalt" class="kucuk">−</button>
+            <span id="saatYazi">16</span>.00
+            <button id="saatArtir" class="kucuk">+</button>
+        </p>
+
+        <p>Ücret: <span id="ucretYazi">1500</span> TL</p>
+
+        <button id="kaydet" type="submit">Kaydet</button>
+        <p id="mesaj"></p>
     </div>
 
+    <div class="kart dolu-kutu">
+        <h3>Dolu Saatler</h3>
+        <p id="doluListe"></p>
+    </div>
 
-
-    <table>
-        <tr>
-            <th>Gün</th>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="pzt" name="gun">
-                <label for="pzt">Pazartesi</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="sali" name="gun">
-                <label for="sali">Salı</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="carsamba" name="gun">
-                <label for="carsamba">Çarşamba</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="persembe" name="gun">
-                <label for="persembe">Perşembe</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="cuma" name="gun">
-                <label for="cuma">Cuma</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="cumartesi" name="gun">
-                <label for="cumartesi">Cumartesi</label>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <input type="radio" id="pazar" name="gun">
-                <label for="pazar">Pazar</label>
-            </td>
-        </tr>
-    </table>
-
-    <p>
-        Saat:
-        <button id="saatAzalt" class="kucuk">−</button>
-        <span id="saatYazi">16</span>.00
-        <button id="saatArtir" class="kucuk">+</button>
-    </p>
-
-    <p>Ücret: <span id="ucretYazi">1500</span> TL</p>
-    
-    <button id="kaydet" type="submit">Kaydet</button>
-    <p id="mesaj"></p>
 </div>
+
 </body>
 </html>

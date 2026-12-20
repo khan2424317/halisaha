@@ -1,3 +1,7 @@
+
+* {
+    box-sizing: border-box;
+}
 body {
     background-image: url("foto.jpg");
     background-size: cover;
@@ -231,6 +235,41 @@ body.karanlik .kart tr:hover {
 }
 
 
+.saha-duzen .kart {
+    width: 100%;
+    margin: 40px 0;
+    border-radius: 15px;
+}
+
+.kart.dolu-kutu {
+    max-width: 300px;
+}
+
+.dolu-kutu h3 {
+    color: darkgreen;
+}
+
+
+.saha-duzen {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* dolu saatler listesi */
+#doluListe {
+    white-space: pre-line;
+    text-align: left;
+    line-height: 1.8;
+    padding: 10px 15px;
+    border-left: 5px solid #c62828;
+    background-color: rgba(198, 40, 40, 0.08);
+    border-radius: 8px;
+}
+
+
 /* telefon görünümü */
 @media (max-width: 600px) {
 
@@ -262,4 +301,14 @@ body.karanlik .kart tr:hover {
     #menu.acik {
         display: block;
     }
+
+    .saha-duzen {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .kart.dolu-kutu {
+        max-width: 450px;
+    }
+
 }

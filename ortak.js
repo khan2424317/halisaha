@@ -23,3 +23,14 @@ const menu = document.querySelector("#menu");
 menuDugme.addEventListener("click", function () {
   menu.classList.toggle("acik");
 });
+
+// SIKÇA SORULAN SORULAR 
+// Bir maddeye tıklayınca acik sınıfını ekler ya da çıkarır.
+
+const maddeler = document.querySelectorAll(".sss-madde");
+
+for (let i = 0; i < maddeler.length; i++) {
+  maddeler[i].addEventListener("click", function () {
+    maddeler[i].classList.toggle("acik");
+  });
+}

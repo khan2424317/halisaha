@@ -143,6 +143,39 @@ body.karanlik #form h2 {
 }
 
 
+/* SIKÇA SORULAN SORULAR */
+.sss {
+    text-align: left;
+}
+
+.sss h2 {
+    text-align: center;
+}
+
+.sss-madde {
+    border-bottom: 1px solid gray;
+    padding: 10px 0;
+}
+
+.sss .soru {
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0;
+}
+
+/* cevaplar başta gizli */
+.sss .cevap {
+    display: none;
+    margin-top: 8px;
+    font-size: 20px;
+}
+
+/* JS acik sınıfını ekleyince cevap görünür */
+.sss-madde.acik .cevap {
+    display: block;
+}
+
+
 /*telefon görünümü*/
 @media (max-width: 600px) {
 

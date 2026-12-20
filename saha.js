@@ -90,3 +90,25 @@ kaydet.addEventListener("click", function () {
     mesaj.textContent = adSoyad.value + ", " + secilenGun + " " + saat + ".00 için rezervasyonunuz alındı. Ücret: " + ucret + " TL.";
   }
 });
+
+//  DOLU SAATLER 
+const gunler = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"];
+const doluListe = document.querySelector("#doluListe");
+
+let liste = "";
+for (let i = 0; i < gunler.length; i++) {
+  for (let s = 16; s <= 23; s++) {
+    const anahtar = sahaAdi + " " + gunler[i] + " " + s;
+
+    // local storagea ekle
+    if (localStorage.getItem(anahtar) !== null) {
+      liste = liste + gunler[i] + " " + s + ".00\n";
+    }
+  }
+}
+
+if (liste === "") {
+  doluListe.textContent = "Henüz dolu saat yok.";
+} else {
+  doluListe.textContent = liste;
+}

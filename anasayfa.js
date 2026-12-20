@@ -2,7 +2,7 @@ let favori1Mi = false;
 
 const favori1 = document.querySelector("#favori1");
 
-// sayfa açılınca deftere bak: daha önce favoriye eklendiyse uygula
+// sayfa açılınca localstorage'a bak daha önce favoriye eklendiyse uygula
 if (localStorage.getItem("favori1") === "evet") {
   favori1Mi = true;
   favori1.textContent = "♥ Favorilerde";
@@ -38,6 +38,13 @@ yorumGonder1.addEventListener("click", function () {
     yorumKutusu1.value = "";
     localStorage.setItem("yorumlar1", yorumListesi1.textContent);   // listeyi kaydet
   }
+});
+// yorumları sil
+const yorumSil1 = document.querySelector("#yorumSil1");
+
+yorumSil1.addEventListener("click", function () {
+  yorumListesi1.textContent = "";          // ekrandan sil
+  localStorage.removeItem("yorumlar1");    // localstoragedan sil
 });
 
 let favori2Mi = false;
@@ -79,5 +86,12 @@ yorumGonder2.addEventListener("click", function () {
     yorumKutusu2.value = "";
     localStorage.setItem("yorumlar2", yorumListesi2.textContent);   // listeyi kaydet
   }
+});
+
+const yorumSil2 = document.querySelector("#yorumSil2");
+
+yorumSil2.addEventListener("click", function () {
+  yorumListesi2.textContent = "";          
+  localStorage.removeItem("yorumlar2");    
 });
 
