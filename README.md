@@ -20,3 +20,6 @@ Telefonda açılan menü ekledim ve rezervasyon formuna ad, telefon ve boş alan
 
 https://drive.google.com/file/d/17oxZoQBVsuf58wk5MbRx-eeqxCSJRgK0/view?usp=sharing (hafta 7)
 İletişim formunu çalışır hale getirdim: boş alanları required ile tarayıcı kontrol ediyor, gönderilince teşekkür mesajı çıkıyor. Ana sayfaya fiyat listesi ekledim, saha sayfasında da seçilen saate göre ücret otomatik hesaplanıyor.
+
+https://drive.google.com/file/d/1cl2np-GE1qwVboPfjV2WsNVCAfr80_Az/view?usp=sharing (hafta 8)
+Saha sayfasına dizi ve iç içe for döngüsüyle localStorage'daki dolu saatleri listeleyen bir bölüm ekledim ve rezervasyon kartıyla yan yana dizdim. Hakkımızda sayfasına tıklayınca açılıp kapanan sıkça sorulan sorular koydum ve yorumlara silme düğmesi ekledim.
